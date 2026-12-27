@@ -1,0 +1,7 @@
+pandas
+numpy
+nltk
+fastapi
+uvicorn
+streamlit
+scikit-learn==1.6.1
